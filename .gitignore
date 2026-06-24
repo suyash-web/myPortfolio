@@ -1,0 +1,50 @@
+### Node
+node_modules/
+
+### Next.js build / output
+.next/
+out/
+build/
+
+### Production
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+### dotenv
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+!.env.example
+
+### Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+
+### macOS
+.DS_Store
+
+### TypeScript
+*.tsbuildinfo
+
+### Yarn PnP
+.pnp.cjs
+.pnp.js
+
+### Build and cache
+dist/
+coverage/
+.cache/
+
+### Vercel
+.vercel/
+
+### Misc
+logs
+*.log
+storyboard-static/
+*.iml

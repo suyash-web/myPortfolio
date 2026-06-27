@@ -56,12 +56,6 @@ export default function Hero() {
             View Projects
           </a>
           <a
-            href={profile.resumeHref}
-            className="px-5 py-2.5 rounded-full border border-line text-hi font-medium text-sm hover:border-signal hover:text-signal transition-colors"
-          >
-            Download Resume
-          </a>
-          <a
             href="#contact"
             className="px-5 py-2.5 rounded-full border border-line text-hi font-medium text-sm hover:border-signal hover:text-signal transition-colors"
           >

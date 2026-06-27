@@ -39,12 +39,6 @@ export default function Nav() {
             </li>
           ))}
         </ul>
-        <a
-          href={profile.resumeHref}
-          className="font-mono text-xs uppercase tracking-wider border border-line px-3 py-1.5 rounded-full hover:border-signal hover:text-signal transition-colors"
-        >
-          Resume ↓
-        </a>
       </nav>
     </header>
   );

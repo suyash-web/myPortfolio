@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Linkedin, Github, FileDown } from "lucide-react";
+import { Mail, Linkedin, Github } from "lucide-react";
 import { profile } from "@/lib/data";
 import Reveal from "./Reveal";
 
@@ -8,7 +8,6 @@ const LINKS = [
   { label: "Email", value: profile.email, href: `mailto:${profile.email}`, Icon: Mail },
   { label: "LinkedIn", value: "suyash-dhir", href: profile.linkedin, Icon: Linkedin },
   { label: "GitHub", value: "suyash-web", href: profile.github, Icon: Github },
-  { label: "Resume", value: "Download PDF", href: profile.resumeHref, Icon: FileDown },
 ];
 
 export default function Contact() {

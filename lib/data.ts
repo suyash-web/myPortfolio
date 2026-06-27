@@ -7,7 +7,6 @@ export const profile = {
   phone: "+1 (480) 329-4196",
   linkedin: "https://www.linkedin.com/in/suyash-dhir-a78296137",
   github: "https://github.com/suyash-web",
-  resumeHref: "/Suyash_Dhir_Resume.pdf",
 };
 
 export type Stage = "perception" | "planning" | "actuation";
